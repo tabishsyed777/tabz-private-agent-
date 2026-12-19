@@ -71,3 +71,49 @@ pytest -q
 This repository contains the agent code, not Qwen or Ollama. The `Qwen2.5-Coder-7B-Instruct` model is published by Qwen under Apache 2.0; see its [official model card and license](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct) for the applicable terms.
 
 Choose a license for this repository before publishing (for example, MIT) if you want others to reuse your code.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["tabz-private-agent-"]
+    root --> n0["add.py: Python source module"]
+    root --> n1["company.py: Python source module"]
+    root --> n2["multiply.py: Python source module"]
+    root --> n3["requirements.txt: Python dependency manifest"]
+    root --> n4["test_add.py: Automated test module"]
+    root --> tests["Tests & Verification"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `tabz-private-agent-` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 7 |
+| **Primary Languages** | Python (4) |
+| **Tests** | Included |
+| **CI / Workflows** | Not configured |
+| **License** | Not specified |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `add.py` | File | 1 | Python source module |
+| `company.py` | File | 1 | Python source module |
+| `multiply.py` | File | 1 | Python source module |
+| `README.md` | File | 1 | Project documentation |
+| `requirements.txt` | File | 1 | Python dependency manifest |
+| `test_add.py` | File | 1 | Automated test module |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Install dependencies** | `pip install -r requirements.txt` |
+| **Run tests** | `python3 -m unittest discover -p 'test*.py'` |
